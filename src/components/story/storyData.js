@@ -1,0 +1,181 @@
+/**
+ * Centralized data configuration for the 5 IT Uravugal Storytelling states.
+ * Follows AGENTS.md rules and provided visual reference truth.
+ */
+
+export const STORIES_DATA = [
+  {
+    id: "who-we-are",
+    index: 0,
+    number: "01",
+    label: "WHO WE ARE",
+    headingPrefix: "Who We",
+    headingAccent: "Are",
+    description:
+      "IT Uravugal is a student-driven professional body of Kongunadu College of Engineering and Technology that brings together IT students to learn, collaborate, innovate, and grow beyond the classroom.",
+    supporting: "— LEARN · COLLABORATE · INNOVATE · GROW",
+    badge: "01 — WHO WE ARE",
+    images: [
+      {
+        id: "v-main",
+        src: "/landing_page/image (5).webp",
+        alt: "Kongunadu College of Engineering and Technology IT students collaborating",
+        caption: "BEYOND THE CLASSROOM",
+        subCaption: "LEARN · COLLABORATE · INNOVATE · GROW",
+        rotation: -2.5,
+        width: "w-[320px] sm:w-[380px] lg:w-[440px]",
+        height: "h-[420px] sm:h-[480px] lg:h-[540px]",
+        position: "right-[8%] sm:right-[12%] lg:right-[15%] top-[12%] lg:top-[10%]",
+      },
+    ],
+    metadata: {
+      cornerBadge: "KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY",
+      keywords: ["LEARN", "COLLABORATE", "INNOVATE", "GROW"],
+    },
+    auraPosition: "bottom-left",
+  },
+  {
+    id: "learn-explore",
+    index: 1,
+    number: "02",
+    label: "LEARN & EXPLORE",
+    headingPrefix: "Learn &",
+    headingAccent: "Explore",
+    description:
+      "Through workshops, seminars, guest lectures, and knowledge-sharing sessions, IT Uravugal provides students with opportunities to explore emerging technologies and expand their technical horizons.",
+    supporting: "— WORKSHOPS · SEMINARS · HORIZONS",
+    badge: "02 — LEARN & EXPLORE",
+    images: [
+      {
+        id: "aim-laptop",
+        src: "/landing_page/image (2).webp",
+        alt: "Students exploring software architecture and emerging tech in IT Uravugal workshop",
+        rotation: -3,
+        width: "w-[280px] sm:w-[340px] lg:w-[390px]",
+        height: "h-[320px] sm:h-[380px] lg:h-[420px]",
+        position: "right-[16%] sm:right-[18%] lg:right-[22%] top-[10%] lg:top-[8%]",
+      },
+      {
+        id: "aim-rover",
+        src: "/landing_page/image (6).webp",
+        alt: "Hands-on tech exploration and student projects",
+        rotation: 4,
+        width: "w-[200px] sm:w-[240px] lg:w-[280px]",
+        height: "h-[200px] sm:h-[240px] lg:h-[280px]",
+        position: "right-[6%] sm:right-[10%] lg:right-[12%] top-[45%] lg:top-[42%]",
+      },
+    ],
+    metadata: {
+      topRight: "WORKSHOPS · SEMINARS · SESSIONS",
+      bottomRight: "EMERGING TECHNOLOGIES · HORIZONS",
+    },
+  },
+  {
+    id: "build-compete",
+    index: 2,
+    number: "03",
+    label: "BUILD & COMPETE",
+    headingPrefix: "Build &",
+    headingAccent: "Compete",
+    description:
+      "Coding competitions, hackathons, and hands-on challenges encourage students to apply their knowledge, solve problems, and turn ideas into practical solutions.",
+    supporting: "— HACKATHONS · COMPETITIONS · SOLUTIONS",
+    badge: "03 — BUILD & COMPETE",
+    images: [
+      {
+        id: "comm-collab",
+        src: "/landing_page/image (7).webp",
+        alt: "Students collaborating in a coding competition sprint",
+        rotation: -2,
+        width: "w-[270px] sm:w-[320px] lg:w-[360px]",
+        height: "h-[240px] sm:h-[280px] lg:h-[310px]",
+        position: "right-[8%] sm:right-[12%] lg:right-[14%] top-[10%] lg:top-[8%]",
+      },
+      {
+        id: "comm-stage",
+        src: "/landing_page/image (3).webp",
+        alt: "Students solving problems together in hands-on challenge",
+        rotation: 3,
+        width: "w-[220px] sm:w-[260px] lg:w-[300px]",
+        height: "h-[190px] sm:h-[220px] lg:h-[250px]",
+        position: "right-[20%] sm:right-[24%] lg:right-[26%] top-[48%] lg:top-[44%]",
+      },
+      {
+        id: "comm-discuss",
+        src: "/landing_page/image (4).webp",
+        alt: "Students brainstorming practical solutions",
+        rotation: -3.5,
+        width: "w-[180px] sm:w-[210px] lg:w-[240px]",
+        height: "h-[170px] sm:h-[200px] lg:h-[230px]",
+        position: "right-[4%] sm:right-[7%] lg:right-[9%] top-[46%] lg:top-[42%]",
+      },
+    ],
+    metadata: {
+      quote: "“Turn ideas into practical solutions.”",
+      doodle: "CODE · COMPETE · CREATE",
+      bottomRight: "HACKATHONS CODING CHALLENGES SOLUTIONS",
+    },
+  },
+  {
+    id: "lead-collaborate",
+    index: 3,
+    number: "04",
+    label: "LEAD & COLLABORATE",
+    headingPrefix: "Lead &",
+    headingAccent: "Collaborate",
+    description:
+      "IT Uravugal nurtures leadership, teamwork, communication, and creativity through collaborative activities, cultural events, quizzes, and student-led initiatives.",
+    supporting: "— LEADERSHIP · TEAMWORK · CREATIVITY",
+    badge: "04 — LEAD & COLLABORATE",
+    images: [
+      {
+        id: "cult-stage",
+        src: "/landing_page/image (8).webp",
+        alt: "Student leaders presenting at IT Uravugal signature event",
+        caption: "LEADERSHIP & CREATIVITY",
+        rotation: -3,
+        width: "w-[280px] sm:w-[330px] lg:w-[380px]",
+        height: "h-[220px] sm:h-[260px] lg:h-[290px]",
+        position: "right-[14%] sm:right-[18%] lg:right-[20%] top-[12%] lg:top-[10%]",
+      },
+      {
+        id: "cult-group",
+        src: "/landing_page/image (11).webp",
+        alt: "Students actively engaged in collaborative teamwork and cultural events",
+        rotation: 3,
+        width: "w-[240px] sm:w-[280px] lg:w-[320px]",
+        height: "h-[200px] sm:h-[230px] lg:h-[260px]",
+        position: "right-[6%] sm:right-[10%] lg:right-[12%] top-[46%] lg:top-[44%]",
+      },
+    ],
+    metadata: {
+      sparkle: true,
+      doodle: "STUDENT-LED INITIATIVES",
+      bottomRight: "TEAMWORK CREATIVITY CULTURE QUIZZES",
+      hasMeshWave: true,
+    },
+  },
+  {
+    id: "connect-grow",
+    index: 4,
+    number: "05",
+    label: "CONNECT & GROW",
+    headingPrefix: "Connect &",
+    headingAccent: "Grow",
+    description:
+      "Industry interactions, outreach programs, and professional engagements help students gain real-world perspectives and prepare for careers, research, and entrepreneurship.",
+    supporting: "— PERSPECTIVES · CAREERS · ENTREPRENEURSHIP",
+    badge: "05 — CONNECT & GROW",
+    stats: [
+      { value: 24, label: "PROJECTS LAUNCHED" },
+      { value: 18, label: "WORKSHOPS CONDUCTED" },
+      { value: 300, suffix: "+", label: "ACTIVE MEMBERS" },
+      { value: 12, label: "SIGNATURE EVENTS" },
+    ],
+    metadata: {
+      auraText: "CAREERS · RESEARCH · ENTREPRENEURSHIP",
+      hasGlobe: true,
+    },
+    auraPosition: "bottom-right",
+  },
+];

@@ -1,0 +1,148 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "From Chatbots to Agents: What Really Makes an AI Agent?",
+      "author": "Mr. Sanjay J",
+      "date": "14th September 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789394899/WhatsApp_Image_2026-09-14_at_12.51.54_PM_ilnoq3.jpg",
+      "yearAndClass": "Final Year IT"
+    },
+    {
+      "id": "2",
+      "title": "The Future of IT in the Era of AI",
+      "author": "Ms.Mythili D",
+      "date": "21st September 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789931322/Landscape_post_2x_ogk8m6.png",
+      "yearAndClass": "Pre-Final Year IT G2"
+    },
+    {
+      "id": "3",
+      "title": "Where do vectors go?From Linear Algebra to the Technology around us",
+      "author": "Mr.Sujith E",
+      "date": "28th September 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1790535338/csea_blog_release_landscape_l9jpn0.png",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "4",
+      "title": "Can AI Be a Therapist?",
+      "author": "Ms.Srinidhi P S",
+      "date": "5th October 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1791122402/Landscape_1920_1080_1x_t9ibwx.png",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "5",
+      "title": "QUANTUM COMPUTING: The Next Frontier of Technology",
+      "author": "Mr.Lokesh P D",
+      "date": "12th October 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1791768975/csea_blog_landscape_thu4or.png",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "6",
+      "title": "AI Hallucinations:Why Intelligent Machines  Get Things Wrong",
+      "author": "Ms.Kalaiarasi D",
+      "date": "19th October 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1792389154/AI_Hallucinations__Blog_Release_Poster.png",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "7",
+      "title": "Can You Trust Your Own Eyes in the Age of AI?-When Seeing is No Longer Believing",
+      "author": "Ms.Kothai Kamatchi",
+      "date": "26th October 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1792952189/Can_You_Trust_Your_Eyes_.png",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "8",
+      "title": "Deleted but Not Gone: What Really Happens When You Delete a File",
+      "author": "Ms.P Ramya Sree",
+      "date": "2nd November 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1793629268/CSEA_Blog_Release__Deleted_but_Not_Gone.png",
+      "yearAndClass": "II Year IT AIML"
+    },
+    {
+      "id": "9",
+      "title": "When Thinking Becomes Optional: Are We Outsourcing Our Intelligence?",
+      "author": "Mr.Sharan V",
+      "date": "9th November 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1794164876/When_Thinking_Becomes_Optional.png",
+      "yearAndClass": "I Year IT AIML"
+    },
+    {
+      "id": "10",
+      "title": "Social Media Privacy: Are We Really Safe?",
+      "author": "Ms.Udhantika",
+      "date": "16th November 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1794803548/Glitch_Profile__Social_Media_Privacy.png",
+      "yearAndClass": "I Year IT G1"
+    },
+    {
+      "id": "11",
+      "title": "From Missed Calls to 5G",
+      "author": "Mr.Deepakkumar S",
+      "date": "23rd November 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1795400439/From_Missed_Calls_to_5G_1.png",
+      "yearAndClass": "Pre-Final Year IT G2"
+    },
+    {
+      "id": "12",
+      "title": "Digital Twins: When Every Real Thing Gets a Virtual Double",
+      "author": "Ms.Shruthi D R",
+      "date": "30th November 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/ouwvfajb/image/upload/v1796012773/Digital_Twins__CSEA_Blog_Release.png",
+      "yearAndClass": "Pre-Final Year IT G2"
+    },
+    {
+      "id": "13",
+      "title": "The Invisible Attack – Understanding Supply Chain Cyberattacks",
+      "author": "Ms.Kalaiarasi D",
+      "date": "7th December 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/frqyykmt/image/upload/v1796625211/122a2afa-1b5e-48f0-a681-3e493eff4754.jpg",
+      "yearAndClass": "II Year IT G1"
+    },
+    {
+      "id": "14",
+      "title": "DeepFake Reality-Can we Still Trust What We See?",
+      "author": "Ms.Dhayanethra S",
+      "date": "14th December 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1797217823/Deepfake_Reality__Digital_Authenticity.png",
+      "yearAndClass": "Pre-Final Year IT G1"
+    },
+    {
+      "id": "15",
+      "title": "Can a Computer Follow the Money?",
+      "author": "Ms.Subhasree LK",
+      "date": "21st December 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/dcscr87a/image/upload/v1797818402/Can_a_Computer_Follow_the_Money_.png",
+      "yearAndClass": "Pre-Final Year IT G2"
+    },
+    {
+      "id": "16",
+      "title": "Why strong passwords and encryption matter more than ever",
+      "author": "Ms.Atchaya Shiri Harini",
+      "date": "28th December 2026",
+      "excerpt": "",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1798438071/CSEA-Blog-Poster-Landscape_gajnv7.png",
+      "yearAndClass": "I Year IT AIML"
+    }
+  ]
+}

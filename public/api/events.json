@@ -1,0 +1,164 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "title": "Into The Upside Down",
+      "category": "Events",
+      "date": "18th November,2025",
+      "venue": "SCPS Lab",
+      "status": "Completed",
+      "description": "Into the Upside Down is an immersive technical gaming event that challenges participants through a series of engaging and competitive rounds. Designed to test problem-solving, logical thinking, strategic decision-making, and technical skills, the event takes participants through a themed journey inspired by the mysterious “Upside Down.” Each round presents unique challenges that require participants to think critically, adapt quickly, and work effectively under pressure. The event provides an exciting platform for students to showcase their skills in a fun, competitive environment while competing for a ₹6,000 prize pool.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789372509/WhatsApp_Image_2026-09-14_at_1.22.27_PM_ni874j.jpg",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789237775/IMG_9304_nbazyt.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789377933/IMG_3742_qhcpkh.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789377934/IMG_3743_w7jzxz.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "2",
+      "title": "Byte and Betrayal",
+      "category": "Events",
+      "date": "5th November,2025",
+      "venue": "Q Block",
+      "status": "Completed",
+      "description": "Byte & Betrayal is an engaging technical quiz and debugging event that challenges participants' knowledge, quick thinking, and problem-solving abilities through two competitive rounds. Round 1 – Buzz Round: Participants answer a mix of technical and non-technical questions, testing their knowledge, awareness, and speed. Round 2 – Fix Bugs in the System: Participants identify and debug errors in code, testing their programming skills, logical reasoning, and ability to troubleshoot under pressure.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789372559/WhatsApp_Image_2026-09-14_at_1.25.41_PM_xczlu8.jpg",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789238945/IMG_7606_qlsutv.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789375841/IMG_2707_1_iah7ef.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789375729/IMG_2691_tzbcrn.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "3",
+      "title": "Infinitum 2026",
+      "category": "Symposium",
+      "date": "13th,14th February,2026",
+      "venue": "IT Dept Labs and Q block classrooms",
+      "status": "Completed",
+      "description": "Infinitum 2026 is the flagship technical fest of the Department of Information Technology (IT Uravugal), Kongunadu College of Engineering and Technology. Designed to ignite innovation and creativity, Infinitum brings together students from diverse backgrounds to compete, collaborate, and learn. The fest features an exciting mix of hackathons, coding contests, workshops, technical and non-technical events, paper presentations, and an open quiz, creating a vibrant platform for skill development and knowledge exchange. With a total prize pool of ₹1,00,000, Infinitum 2026 celebrates talent, problem-solving, and emerging technologies. Theme: \"The Silent Rise of a Limitless Future\" — Driven by this theme, Infinitum 2026 aims to inspire students to explore cutting-edge advancements and shape the future of technology.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789239770/WhatsApp_Image_2026-09-13_at_12.31.56_AM_qyqplm.jpg",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789375216/IMG_3338_rctuex.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789375215/IMG_3356_rpbsup.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789375506/DJI_20260214_142554_356_ugjkcx.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "4",
+      "title": "Open Quiz",
+      "category": "Events",
+      "date": "13th February,2026",
+      "venue": "D block Conference Hall",
+      "status": "Completed",
+      "description": "A general knowledge and technical quiz open to all participants, testing awareness across technology, current affairs, and beyond. Teams compete through multiple rounds of rapid-fire questions, buzzer rounds, and visual/audio-based rounds, with points awarded for accuracy and speed. The team with the highest cumulative score at the end advances to the finals, where a high-stakes tie-breaker round decides the ultimate winner.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789373007/infinitumopenquiz_pkfgv7.png",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789308982/1953_1_i4mi4f.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374771/1947_lzy9tx.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374770/1951_1_harddg.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "5",
+      "title": "Thooral Hackathon",
+      "category": "Hackathon",
+      "date": "13th, 14th February,2026",
+      "venue": "IT Dept Labs",
+      "status": "Completed",
+      "description": "Thooral Hackathon is a 2-day technical event conducted as a part of Infinitium 2026 , designed to simulate a real-world software engineering lifecycle. Participants ideate solutions, create structured documentation, develop working prototypes, and present their solutions across domains such as Full Stack Development, Machine Learning, and Blockchain. The event emphasizes innovation, teamwork, and industry-relevant development practices.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789373075/Thooral_amkhpw.png",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789307872/IMG_0227_egccy7_n16khq.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374612/IMG_0537_mcf7ng.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374612/IMG_0214_1_k6fbwu.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "6",
+      "title": "Ikigai in AI",
+      "category": "Workshop",
+      "date": "7th March, 2025",
+      "venue": "AIR Lab",
+      "status": "Completed",
+      "description": "Ikigai in AI is a purpose-driven workshop that explores the intersection of artificial intelligence and personal growth. It encourages participants to reflect on their passions, strengths, values, and aspirations while discovering how AI can be used as a tool to explore meaningful opportunities and shape their future.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789308657/IMG_2555_tnywak.jpg",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789308657/IMG_2555_tnywak.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789373578/IMG_2564_yezptw.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789373564/IMG_2533_1_1_iq2hyr.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "7",
+      "title": "Nexus",
+      "category": "Hackathon",
+      "date": "7th,8th March,2025",
+      "venue": "IT Dept Labs",
+      "status": "Completed",
+      "description": "Nexus Hackathon is a 2-day technical event conducted as a part of Infinitium 2025 , designed to simulate a real-world software engineering lifecycle. Participants ideate solutions, create structured documentation, develop working prototypes, and present their solutions across domains such as Full Stack Development, Machine Learning, and Blockchain. The event emphasizes innovation, teamwork, and industry-relevant development practices.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789307919/IMG_2582_bdfjoe.jpg",
+      "photos": [
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374233/IMG_2603_2_ex0bfj.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374127/IMG_2593_lcowpu.jpg",
+        "https://res.cloudinary.com/drxmhgudx/image/upload/v1789374112/IMG_2614_2_hshkef.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "8",
+      "title": "Kanal",
+      "category": "Events",
+      "date": "29th,30th September,2026",
+      "venue": "IT Dept Labs",
+      "status": "Completed",
+      "description": "Kanal is a two-round sprint coding event organised by the Department of Information Technology (IT Uravugal) of Kongunadu College of Engineering and Technology, exclusively for first and second-year students. True to its name, Kanal is about igniting the spark of problem-solving and innovation in young minds. The event begins with the Sprint Qualifier, where teams think on their feet and solve challenges to earn their place in the next round. Shortlisted teams then move on to the Sprint Hackathon, a fast-paced round where they must build, adapt, and collaborate to create solutions under time pressure.",
+      "preview": "https://res.cloudinary.com/drxmhgudx/image/upload/v1790356698/WhatsApp_Image_2026-09-25_at_10.47.57_PM_ttcrn3.jpg",
+      "photos": [
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1792249999/IMG_0162.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1792250013/IMG_6102.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1792249991/IMG_0142.jpg"
+      ],
+      "registrationLink": ""
+    },
+    {
+      "id": "9",
+      "title": "GTA Fortune Run",
+      "category": "Events",
+      "date": "20th November,2026",
+      "venue": "",
+      "status": "Completed",
+      "description": "GTA-themed non-technical team event consisting of six mini-games.",
+      "preview": "https://res.cloudinary.com/ouwvfajb/image/upload/v1793777876/WhatsApp_Image_2026-11-04_at_13.00.04.jpg",
+      "photos": [
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1795934337/WhatsApp_Image_2026-11-29_at_12.08.20.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1795934114/WhatsApp_Image_2026-11-29_at_12.04.46.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1795934335/WhatsApp_Image_2026-11-29_at_12.08.20_1.jpg"
+      ],
+      "registrationLink": "https://csea.psgtech.ac.in/gtafortunerun26/"
+    },
+    {
+      "id": "10",
+      "title": "COMPUTE 50",
+      "category": "Hackathon",
+      "date": "4th,5th December,2026",
+      "venue": "",
+      "status": "Completed",
+      "description": "COMPUTE 50 HACKATHON is a two-day technical innovation event organised by IT Uravugal as part of the celebrations commemorating 50 years of the M.E. IT programme at Kongunadu College of Engineering and Technology. The hackathon brings together students from diverse academic backgrounds to identify real-world problems and build technology-driven solutions.",
+      "preview": "https://res.cloudinary.com/ouwvfajb/image/upload/v1795933459/WhatsApp_Image_2026-11-20_at_20.43.28.jpg",
+      "photos": [
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1797913174/7eb97a56-ca6c-4763-a318-df02493e9763.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1797913417/WhatsApp_Image_2026-12-22_at_09.52.08.jpg",
+        "https://res.cloudinary.com/ouwvfajb/image/upload/v1797913417/WhatsApp_Image_2026-12-22_at_09.51.54.jpg"
+      ],
+      "registrationLink": "https://csea.psgtech.ac.in/compute50"
+    }
+  ]
+}
