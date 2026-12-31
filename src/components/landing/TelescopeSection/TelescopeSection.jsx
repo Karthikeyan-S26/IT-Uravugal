@@ -210,26 +210,9 @@ function TelescopeSection() {
     />
   </a>
 </div>
-      {/* Stylized IT Uravugal scripts flanking either side of the hero */}
-      <img
-        src="/csea_stickers/csea_script.png"
-        alt=""
-        aria-hidden="true"
-        className="hidden md:block pointer-events-none select-none absolute z-20 left-[2vw] top-[57%] w-[13vw] max-w-[210px] -rotate-[8deg] opacity-90 drop-shadow-[0_4px_14px_rgba(37,99,235,0.18)]"
-        draggable={false}
-      />
-      <img
-        src="/csea_stickers/csea_script.png"
-        alt=""
-        aria-hidden="true"
-        className="hidden md:block pointer-events-none select-none absolute z-20 right-[2vw] top-[57%] w-[13vw] max-w-[210px] rotate-[8deg] opacity-90 drop-shadow-[0_4px_14px_rgba(37,99,235,0.18)]"
-        draggable={false}
-      />
+      {/* Top-Center Institutional & Brand Logos */}
       {/* Hero text placed in dead center */}
-      <h1>
-        <span className="left">we are</span>
-        <span className="right">IT Uravugal ; )</span>
-      </h1>
+      
 
       {/* Central logo and college text positioned below center */}
       <div className="center-identity">
@@ -261,9 +244,8 @@ function TelescopeSection() {
 
         <div className="center-identity__text">
           <p className="association-name">
-            IT Uravugal
+            KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY
           </p>
-          <p className="college-name">KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY</p>
           <div className="accent-bar" aria-hidden="true" />
         </div>
       </div>
