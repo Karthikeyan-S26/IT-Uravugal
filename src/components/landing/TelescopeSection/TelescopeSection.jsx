@@ -196,38 +196,35 @@ function TelescopeSection() {
   className="absolute top-3 left-1/2 -translate-x-1/2 sm:top-6 z-30 select-none pointer-events-auto flex items-center justify-center gap-2 sm:gap-6 md:gap-8 max-w-[96vw] transition-opacity duration-300"
 >
   <img
-    src="/logos/hundred.png"
-    alt="Kongunadu College"
-    className="h-7 sm:h-[2.85rem] md:h-[3.6rem] lg:h-[4.05rem] w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105"
-    draggable={false}
-  />
-  <img
-    src="/logos/psg.png"
+    src="/logos/kncet.png"
     alt="Kongunadu College of Engineering and Technology"
     className="h-7 sm:h-[2.85rem] md:h-[3.6rem] lg:h-[4.05rem] w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105"
     draggable={false}
   />
   <a href="/" aria-label="IT Uravugal Home" className="block focus:outline-none focus:ring-2 focus:ring-[#0026ff]/30 rounded-lg">
     <img
-      src="/logos/csea.png"
+      src="/logos/it-uravugal.png"
       alt="IT Uravugal Logo"
       className="h-8 sm:h-[3.25rem] md:h-[4.05rem] lg:h-[4.85rem] w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105"
       draggable={false}
     />
   </a>
-  <img
-    src="/logos/PSGLogo.png"
-    alt="Kongunadu College Logo"
-    className="h-7 sm:h-[2.85rem] md:h-[3.6rem] lg:h-[4.05rem] w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105"
-    draggable={false}
-  />
-  <img
-    src="/logos/Year75w.png"
-    alt="75 Years"
-    className="h-7 sm:h-[2.85rem] md:h-[3.6rem] lg:h-[4.05rem] w-auto object-contain drop-shadow-sm transition-transform duration-200 hover:scale-105"
-    draggable={false}
-  />
 </div>
+      {/* Stylized IT Uravugal scripts flanking either side of the hero */}
+      <img
+        src="/csea_stickers/csea_script.png"
+        alt=""
+        aria-hidden="true"
+        className="hidden md:block pointer-events-none select-none absolute z-20 left-[2vw] top-[57%] w-[13vw] max-w-[210px] -rotate-[8deg] opacity-90 drop-shadow-[0_4px_14px_rgba(37,99,235,0.18)]"
+        draggable={false}
+      />
+      <img
+        src="/csea_stickers/csea_script.png"
+        alt=""
+        aria-hidden="true"
+        className="hidden md:block pointer-events-none select-none absolute z-20 right-[2vw] top-[57%] w-[13vw] max-w-[210px] rotate-[8deg] opacity-90 drop-shadow-[0_4px_14px_rgba(37,99,235,0.18)]"
+        draggable={false}
+      />
       {/* Hero text placed in dead center */}
       <h1>
         <span className="left">we are</span>

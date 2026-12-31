@@ -58,7 +58,7 @@ export function useBlogPost(id) {
     setError(null);
     try {
       const base = import.meta.env.VITE_API_BASE_URL || "";
-      const res = await fetch(`${base}/api/blogs/${encodeURIComponent(id)}`);
+      const res = await fetch(`${base}/api/posts/${encodeURIComponent(id)}`);
 
       if (!res.ok) {
         const body = await res.json().catch(() => null);

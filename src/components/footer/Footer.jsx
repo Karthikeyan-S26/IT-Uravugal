@@ -118,7 +118,7 @@ const Footer = ({ onOpenTeam }) => {
     { label: "Achievements", href: "#" },
     { label: "FAQs", href: "#" },
     { label: "Join Us", href: "#" },
-    { label: "Contact", href: "mailto:csea.cse@psgtech.ac.in" },
+    { label: "Contact", href: "mailto:hodit@kongunadu.ac.in" },
   ];
 
   return (
@@ -397,7 +397,7 @@ const Footer = ({ onOpenTeam }) => {
             {/* Bottom Slogan with Sparkle Star */}
             <div className="csea-footer__bottom-motto">
               <span className="csea-footer__motto-text">
-                BUILD · LEARN · CREATE · TOGETHER
+                COMPETENT · RESEARCHERS · ENTREPRENEURS · VALUES
               </span>
               <span className="csea-footer__motto-line" aria-hidden="true" />
               <span className="csea-footer__motto-star" aria-hidden="true">

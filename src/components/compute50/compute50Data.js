@@ -1,14 +1,14 @@
 
 
 export const COMPUTE50_INTRO = {
-  eyebrow: "Golden Jubilee · M.E. CSE",
+  eyebrow: "IT Uravugal · Department of Information Technology",
   theme: "From Legacy to Limitless",
   description:
-    "Fifty years of the M.E. Computer Science and Engineering programme at Kongunadu College of Engineering and Technology, celebrated with three distinguished lectures and a national-level hackathon.",
+    "Distinguished lectures, hands-on workshops and a national-level hackathon bringing together the students, faculty and industry partners of the Department of Information Technology at Kongunadu College of Engineering and Technology.",
   link: "https://csea.psgtech.ac.in/compute50",
   // Optional headline numbers shown under the intro. Edit or remove.
   stats: [
-    { value: "50", label: "Years of M.E. CSE" },
+    { value: "2007", label: "Department established" },
     { value: "03", label: "Distinguished lectures" },
     { value: "01", label: "National hackathon" },
   ],
@@ -50,7 +50,7 @@ export const COMPUTE50_EVENTS = [
   {
     id: "hackathon",
     type: "Hackathon",
-    title: "COMPUTE50 National Hackathon",
+    title: "IT Uravugal National Hackathon",
     speaker: "Online preliminary · Offline finale",
     designation: "Chief guest: Dr. Srinivasan Aruchamy",
     date: "4–5 December 2026",

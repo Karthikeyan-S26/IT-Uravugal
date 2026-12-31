@@ -12,8 +12,8 @@ export const STORIES_DATA = [
     headingPrefix: "Who We",
     headingAccent: "Are",
     description:
-      "IT Uravugal is a student-driven professional body of Kongunadu College of Engineering and Technology that brings together IT students to learn, collaborate, innovate, and grow beyond the classroom.",
-    supporting: "— LEARN · COLLABORATE · INNOVATE · GROW",
+      "Established in 2007 with an intake of 60 students for B.Tech. IT, the Department of Information Technology at Kongunadu College of Engineering and Technology is recognized as a Research Center by Anna University, Chennai — preparing industry-ready professionals, researchers and entrepreneurs.",
+    supporting: "— EST. 2007 · UG INTAKE 60 · RESEARCH CENTER",
     badge: "01 — WHO WE ARE",
     images: [
       {
@@ -42,8 +42,8 @@ export const STORIES_DATA = [
     headingPrefix: "Learn &",
     headingAccent: "Explore",
     description:
-      "Through workshops, seminars, guest lectures, and knowledge-sharing sessions, IT Uravugal provides students with opportunities to explore emerging technologies and expand their technical horizons.",
-    supporting: "— WORKSHOPS · SEMINARS · HORIZONS",
+      "Our faculty specialize in Wireless Networks, Network Security, Data Science, Cyber Security, Artificial Intelligence, Machine Learning, Image Processing, Cloud Computing, Mobile Computing and Software Engineering, enriched by value-added courses, in-house seminars and workshops.",
+    supporting: "— VALUE-ADDED COURSES · SEMINARS · WORKSHOPS",
     badge: "02 — LEARN & EXPLORE",
     images: [
       {
@@ -66,8 +66,8 @@ export const STORIES_DATA = [
       },
     ],
     metadata: {
-      topRight: "WORKSHOPS · SEMINARS · SESSIONS",
-      bottomRight: "EMERGING TECHNOLOGIES · HORIZONS",
+      topRight: "AI · ML · CYBER SECURITY · DATA SCIENCE",
+      bottomRight: "CLOUD · NETWORKS · SOFTWARE ENGINEERING",
     },
   },
   {
@@ -78,8 +78,8 @@ export const STORIES_DATA = [
     headingPrefix: "Build &",
     headingAccent: "Compete",
     description:
-      "Coding competitions, hackathons, and hands-on challenges encourage students to apply their knowledge, solve problems, and turn ideas into practical solutions.",
-    supporting: "— HACKATHONS · COMPETITIONS · SOLUTIONS",
+      "The department generated 12.75 lakhs through the MSME Idea Hackathon. Periodic hackathons, coding competitions and project-based learning turn classroom concepts into solutions for real-world problems.",
+    supporting: "— MSME IDEA HACKATHON · PROJECTS · SOLUTIONS",
     badge: "03 — BUILD & COMPETE",
     images: [
       {
@@ -111,9 +111,9 @@ export const STORIES_DATA = [
       },
     ],
     metadata: {
-      quote: "“Turn ideas into practical solutions.”",
-      doodle: "CODE · COMPETE · CREATE",
-      bottomRight: "HACKATHONS CODING CHALLENGES SOLUTIONS",
+      quote: "“Turn ideas into real-world solutions.”",
+      doodle: "CODE · HACK · CREATE",
+      bottomRight: "MSME HACKATHON · INDUSTRY CHALLENGES",
     },
   },
   {
@@ -124,8 +124,8 @@ export const STORIES_DATA = [
     headingPrefix: "Lead &",
     headingAccent: "Collaborate",
     description:
-      "IT Uravugal nurtures leadership, teamwork, communication, and creativity through collaborative activities, cultural events, quizzes, and student-led initiatives.",
-    supporting: "— LEADERSHIP · TEAMWORK · CREATIVITY",
+      "Students are encouraged to participate in conferences, workshops, seminars, symposia and guest lectures, while research motives and entrepreneurial ideas are guided with proper training, motivation and mentor support.",
+    supporting: "— EXTRACURRICULAR · RESEARCH · ENTREPRENEURSHIP",
     badge: "04 — LEAD & COLLABORATE",
     images: [
       {
@@ -151,7 +151,7 @@ export const STORIES_DATA = [
     metadata: {
       sparkle: true,
       doodle: "STUDENT-LED INITIATIVES",
-      bottomRight: "TEAMWORK CREATIVITY CULTURE QUIZZES",
+      bottomRight: "CONFERENCES · SYMPOSIA · GUEST LECTURES",
       hasMeshWave: true,
     },
   },
@@ -163,17 +163,17 @@ export const STORIES_DATA = [
     headingPrefix: "Connect &",
     headingAccent: "Grow",
     description:
-      "Industry interactions, outreach programs, and professional engagements help students gain real-world perspectives and prepare for careers, research, and entrepreneurship.",
-    supporting: "— PERSPECTIVES · CAREERS · ENTREPRENEURSHIP",
+      "Curriculum-based formal education and industry-focused informal education prepare students for day-one industry readiness, with placements in Accenture, CTS, TCS, Wipro, Infosys, Infoview and other leading IT services companies.",
+    supporting: "— INDUSTRY · PLACEMENTS · RESEARCH",
     badge: "05 — CONNECT & GROW",
     stats: [
-      { value: 24, label: "PROJECTS LAUNCHED" },
-      { value: 18, label: "WORKSHOPS CONDUCTED" },
-      { value: 300, suffix: "+", label: "ACTIVE MEMBERS" },
-      { value: 12, label: "SIGNATURE EVENTS" },
+      { value: 2007, label: "DEPARTMENT ESTABLISHED" },
+      { value: 60, label: "UG INTAKE" },
+      { value: 9, label: "INDUSTRY & ACADEMIC MoUs" },
+      { value: 12.75, suffix: "L", label: "MSME HACKATHON FUND" },
     ],
     metadata: {
-      auraText: "CAREERS · RESEARCH · ENTREPRENEURSHIP",
+      auraText: "PLACEMENTS · RESEARCH · ENTREPRENEURSHIP",
       hasGlobe: true,
     },
     auraPosition: "bottom-right",

@@ -539,6 +539,45 @@
         }
       ],
       "preview": "https://res.cloudinary.com/ouwvfajb/image/upload/v1797914313/WhatsApp_Image_2026-11-20_at_15.52.32.jpg"
+    },
+    {
+      "id": "34",
+      "rowIndex": 34,
+      "title": "Department of Information Technology Established",
+      "date": "2007",
+      "description": "The Department of Information Technology was established with an intake of 60 students for the UG programme B.Tech. IT.",
+      "descriptionParts": [
+        {
+          "text": "The Department of Information Technology was established with an intake of 60 students for the UG programme B.Tech. IT."
+        }
+      ],
+      "preview": ""
+    },
+    {
+      "id": "35",
+      "rowIndex": 35,
+      "title": "Recognized as Research Center",
+      "date": "Anna University, Chennai",
+      "description": "The Department of IT was recognized as a Research Center by Anna University, Chennai for pursuing Ph.D.",
+      "descriptionParts": [
+        {
+          "text": "The Department of IT was recognized as a Research Center by Anna University, Chennai for pursuing Ph.D."
+        }
+      ],
+      "preview": ""
+    },
+    {
+      "id": "36",
+      "rowIndex": 36,
+      "title": "MSME Idea Hackathon Fund",
+      "date": "12.75 Lakhs",
+      "description": "The department generated 12.75 lakhs through the Micro, Small and Medium Enterprises (MSME) Idea Hackathon.",
+      "descriptionParts": [
+        {
+          "text": "The department generated 12.75 lakhs through the Micro, Small and Medium Enterprises (MSME) Idea Hackathon."
+        }
+      ],
+      "preview": ""
     }
   ]
 }

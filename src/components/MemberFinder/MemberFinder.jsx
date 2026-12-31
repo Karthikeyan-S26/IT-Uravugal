@@ -222,13 +222,13 @@ export function MemberFinder() {
       <div className="relative z-10 w-full mb-8 sm:mb-12 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
         <div className="w-full max-w-[380px] lg:max-w-[460px]">
           <p className="text-[10px] sm:text-sm font-semibold uppercase tracking-[0.35em] text-[#5258FF] lg:text-base">
-            05 / Members
+            05 / Faculty
           </p>
           <h2 className="mt-2 sm:mt-4 text-2xl sm:text-5xl font-medium leading-[1.08] sm:leading-[0.95] tracking-[-0.03em] sm:tracking-[-0.055em] lg:text-6xl text-neutral-900">
-            IT Uravugal Members &amp; Teams
+            IT Uravugal Faculty &amp; Staff
           </h2>
           <p className="mt-2 sm:mt-6 text-xs sm:text-lg leading-[1.5] tracking-[-0.01em] text-black/60 lg:text-xl">
-            Guided by our visionaries, driven by our students — meet the teams that power every IT Uravugal initiative.
+            Meet the teaching faculty, adjunct faculty and supporting staff of the Department of Information Technology.
           </p>
         </div>
 

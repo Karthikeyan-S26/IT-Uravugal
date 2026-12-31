@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "id": "50",
+      "roll": "50",
+      "name": "Dr.J.Preetha",
+      "position": "Patron",
+      "vertical": "Head",
+      "yearAndClass": "Professor & Dean (Academic & IQAC)",
+      "year": "Professor & Dean (Academic & IQAC)",
+      "photo": "https://res.cloudinary.com/snc8rhlo/image/upload/v1789281514/24z232_ShivaniPrithika1_-_24Z232_-_K_K_SHIVANI_PRITHIKA.jpg",
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    },
+    {
+      "id": "51",
+      "roll": "51",
+      "name": "Dr.P.Preethi",
+      "position": "Co - Patron",
+      "vertical": "Head",
+      "yearAndClass": "Asso. Prof. & Head",
+      "year": "Asso. Prof. & Head",
+      "photo": "https://res.cloudinary.com/snc8rhlo/image/upload/v1789281733/25Z331_Jai_Surya_Suresh_Kumar_-_25Z331_-_JAI_SURYA_SURESH_KUMAR.jpg",
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    },
+    {
+      "id": "52",
+      "roll": "52",
+      "name": "Dr.K.Muthumanickam",
+      "position": "Faculty Advisor",
+      "vertical": "Head",
+      "yearAndClass": "Professor",
+      "year": "Professor",
+      "photo": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789326650/WhatsApp_Image_2026-09-13_at_10.35.37_PM_belain.jpg",
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    },
+    {
+      "id": "53",
+      "roll": "53",
+      "name": "Mr.J.Sathishkumar",
+      "position": "Co - Faculty Advisor",
+      "vertical": "Head",
+      "yearAndClass": "Assistant Professor",
+      "year": "Assistant Professor",
+      "photo": "https://res.cloudinary.com/snc8rhlo/image/upload/v1789281810/25MZ02_-DHANA_SREE_R_-_25MZ02_-_DHANA_SREE_R.jpg",
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    },
+    {
+      "id": "54",
+      "roll": "54",
+      "name": "Mr.R.Palani Kumar",
+      "position": "Secretary",
+      "vertical": "Head",
+      "yearAndClass": "Assistant Professor",
+      "year": "Assistant Professor",
+      "photo": "https://res.cloudinary.com/drxmhgudx/image/upload/v1789281958/24n436_Shelvaaathithyan_VK_-_24N436_-_SHELVAAATHITHYAN_V_K_zlmpnu.jpg",
+      "github": "",
+      "linkedin": "",
+      "email": ""
+    }
+  ]
+}

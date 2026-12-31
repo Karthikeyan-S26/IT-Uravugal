@@ -28,6 +28,21 @@ function resolvePhotoUrl(photo) {
 // Team descriptions & metadata mapping
 // description → desktop, mobileDescription → phones (shorter, so it stays on one or two lines)
 export const TEAM_META = {
+  "Teaching Faculty": {
+    description: "Qualified and experienced faculty specializing in Wireless Networks, Network Security, Data Science, Cyber Security, AI, Machine Learning, Image Processing, Cloud Computing, Mobile Computing and Software Engineering.",
+    mobileDescription: "Our teaching faculty and research mentors.",
+    defaultInterests: ["Teaching", "Research", "AI & ML", "Networks", "Security"],
+  },
+  "Adjunct Faculty": {
+    description: "Industry and academic practitioners who bring real-world expertise into the department.",
+    mobileDescription: "Industry expertise for our students.",
+    defaultInterests: ["Industry", "Mentorship", "Practice"],
+  },
+  "Supporting Staff": {
+    description: "The technical and laboratory staff who keep our labs, infrastructure and learning environment running every day.",
+    mobileDescription: "The people behind our labs and infrastructure.",
+    defaultInterests: ["Labs", "Infrastructure", "Support"],
+  },
   Technical: {
     description: "Engineering IT Uravugal's technical edge — building systems, leading hackathons and turning ideas into working solutions.",
     mobileDescription: "Building IT Uravugal's technical edge.",

@@ -62,7 +62,7 @@ export default function Visionaries() {
   useEffect(() => {
     let cancelled = false;
 
-    fetch(`${API_BASE}/api/members/head`)
+    fetch(`${API_BASE}/api/head`)
       .then((res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();
@@ -118,8 +118,8 @@ export default function Visionaries() {
             The Visionaries Behind IT Uravugal
           </h2>
           <p className="mt-2 sm:mt-6 text-xs sm:text-lg leading-[1.5] tracking-[-0.01em] text-black/60 lg:text-xl">
-            The leadership that laid our foundation and continues to guide our vision — from our
-            Managing Trustee and Principal to the Head of IT, our Faculty Advisors and Secretary.
+            The leadership that guides our vision — from our Dean and Head of the Department of
+            Information Technology to our Faculty Advisors and IT Uravugal Secretary.
           </p>
         </div>
       </div>

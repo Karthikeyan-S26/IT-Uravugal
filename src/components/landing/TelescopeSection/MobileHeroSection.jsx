@@ -144,42 +144,21 @@ export function MobileHeroSection() {
       <div className="relative z-10 w-full flex items-center justify-center pt-1 px-2">
         <div className="flex items-center justify-center gap-2 sm:gap-3 max-w-[90vw] mx-auto">
           <img
-            src="/logos/hundred.png"
-            alt="Kongunadu College"
-            className="h-5 sm:h-5.5 w-auto object-contain shrink-0"
-            style={{ height: "20px", maxHeight: "22px", width: "auto" }}
-            draggable={false}
-          />
-          <img
-            src="/logos/psg.png"
-            alt="Kongunadu College"
+            src="/logos/kncet.png"
+            alt="Kongunadu College of Engineering and Technology"
             className="h-5 sm:h-5.5 w-auto object-contain shrink-0"
             style={{ height: "20px", maxHeight: "22px", width: "auto" }}
             draggable={false}
           />
           <a href="/" aria-label="IT Uravugal Home" className="inline-flex items-center shrink-0">
             <img
-              src="/logos/csea.png"
+              src="/logos/it-uravugal.png"
               alt="IT Uravugal Logo"
               className="h-6 sm:h-6.5 w-auto object-contain shrink-0"
               style={{ height: "24px", maxHeight: "26px", width: "auto" }}
               draggable={false}
             />
           </a>
-          <img
-            src="/logos/PSGLogo.png"
-            alt="Kongunadu College Crest"
-            className="h-5 sm:h-5.5 w-auto object-contain shrink-0"
-            style={{ height: "20px", maxHeight: "22px", width: "auto" }}
-            draggable={false}
-          />
-          <img
-            src="/logos/Year75w.png"
-            alt="75 Years"
-            className="h-5 sm:h-5.5 w-auto object-contain shrink-0"
-            style={{ height: "20px", maxHeight: "22px", width: "auto" }}
-            draggable={false}
-          />
         </div>
       </div>
 

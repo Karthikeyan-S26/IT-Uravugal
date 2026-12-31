@@ -39,7 +39,7 @@ export default function EcellCTA({ href = "https://csea.psgtech.ac.in/ecell" }) 
         {/* Copy */}
         <span className="relative flex flex-1 flex-col items-center sm:items-start">
           <span className="text-[10px] font-semibold uppercase tracking-[0.35em] text-[#2563eb] sm:text-xs">
-            E-Cell · Entrepreneurship Cell
+            IT Uravugal · Entrepreneurship & Innovation
           </span>
           <span className="mt-2 text-[26px] font-medium leading-[1.08] tracking-[-0.03em] text-[#1e293b] sm:text-[34px] lg:text-[40px]">
             Got an idea?{" "}
@@ -48,13 +48,13 @@ export default function EcellCTA({ href = "https://csea.psgtech.ac.in/ecell" }) 
             </span>
           </span>
           <span className="mt-3 max-w-[620px] text-[13px] font-normal leading-relaxed text-slate-500 sm:text-[15px]">
-            Every big company started as a small idea someone refused to let go of. The Entrepreneurship Cell is where
-            students turn those ideas into real ventures: brainstorming problems worth solving, finding teammates and
-            co-founders, learning from founders and mentors, and pitching with confidence. Whether you have a business
-            plan or just a spark, E-Cell gives you the people, the push and the platform to start building.
+            Our department gives young minds an entrepreneur program, MSME Idea Hackathon support and industry
+            mentorship to turn ideas into real ventures. From brainstorming problems worth solving to finding
+            co-founders and pitching with confidence, IT Uravugal gives you the people, the push and the platform
+            to start building.
           </span>
           <span className="mt-4 flex flex-wrap justify-center gap-1.5 sm:justify-start">
-            {["Ideation", "Mentorship", "Founder talks", "Pitching", "Startup community"].map((t) => (
+            {["Ideation", "MSME Hackathon", "Mentorship", "Founder talks", "Pitching"].map((t) => (
               <span
                 key={t}
                 className="rounded-full bg-[#eff6ff] px-3 py-1 text-[11px] font-semibold text-[#2563eb] ring-1 ring-[#3b82f6]/15 sm:text-[12px]"

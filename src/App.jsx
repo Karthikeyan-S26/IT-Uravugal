@@ -147,7 +147,7 @@ function HomePage() {
 
           <BlogCTA />
 
-          {/* Links out to the E-Cell site (csea.psgtech.ac.in/ecell) */}
+          {/* Entrepreneurship & Innovation section */}
           
 
           <Skiper28 />
@@ -188,19 +188,19 @@ function App() {
     { label: "About", ariaLabel: "Learn about us", link: "#about" },
     { label: "Clubs", ariaLabel: "Explore Affiliated Clubs", link: "#affiliated-clubs" },
     { label: "Events", ariaLabel: "Explore IT Uravugal events", link: "#events" },
-    { label: "Compute 50", ariaLabel: "Compute 50 celebration", link: "#compute50" },
+    { label: "Tech Events", ariaLabel: "IT Uravugal lectures and hackathon", link: "#compute50" },
     { label: "Timeline", ariaLabel: "See our journey and milestones", link: "#timeline" },
     { label: "Visionaries", ariaLabel: "Meet the IT Uravugal heads", link: "#visionaries" },
-    { label: "Members", ariaLabel: "Explore IT Uravugal members", link: "#memberfinder" },
+    { label: "Faculty", ariaLabel: "Explore IT Uravugal faculty", link: "#memberfinder" },
     { label: "Blogs", ariaLabel: "Read our blogs", link: "/blogs" },
-    { label: "E-Cell", ariaLabel: "Visit the E-Cell website", link: "https://csea.psgtech.ac.in/ecell" },
-    { label: "Contact", ariaLabel: "Get in touch", link: "mailto:csea.cse@psgtech.ac.in" },
+    { label: "E-Cell", ariaLabel: "Explore entrepreneurship and innovation", link: "#ecell" },
+    { label: "Contact", ariaLabel: "Get in touch", link: "mailto:hodit@kongunadu.ac.in" },
   ];
 
   const socialItems = [
-    { label: "Instagram", link: "https://instagram.com/cseapsgtech" },
-    { label: "GitHub", link: "https://github.com/CSEA-PSGTech" },
-    { label: "LinkedIn", link: "https://www.linkedin.com/company/cse-association-psg-tech/" },
+    { label: "Instagram", link: "https://instagram.com/kongunaduengg" },
+    { label: "Facebook", link: "https://facebook.com/kongunadu.trichy" },
+    { label: "LinkedIn", link: "https://www.linkedin.com/school/kongunadu-college-of-engineering-and-technology" },
   ];
 
   return (
