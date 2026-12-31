@@ -54,7 +54,7 @@ function TelescopeSection() {
     const u = Math.max(0, Math.min(1, clientX / width));
     const v = Math.max(0, Math.min(1, 1.0 - clientY / height));
     const dist = Math.hypot(u - prevPointerRef.current.x, v - prevPointerRef.current.y);
-    const instantVelocity = Math.min(2.0, (dist / dt) * 0.08);
+    const instantVelocity = Math.min(3.0, (dist / dt) * 0.12);
 
     prevPointerRef.current = { x: u, y: v, time: now };
     pointerRef.current = {
@@ -261,7 +261,7 @@ function TelescopeSection() {
 
         <div className="center-identity__text">
           <p className="association-name">
-            DEPARTMENT OF INFORMATION TECHNOLOGY
+            IT Uravugal
           </p>
           <p className="college-name">KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY</p>
           <div className="accent-bar" aria-hidden="true" />

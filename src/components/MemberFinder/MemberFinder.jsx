@@ -228,7 +228,7 @@ export function MemberFinder() {
             IT Uravugal Faculty &amp; Staff
           </h2>
           <p className="mt-2 sm:mt-6 text-xs sm:text-lg leading-[1.5] tracking-[-0.01em] text-black/60 lg:text-xl">
-            Meet the teaching faculty, adjunct faculty and supporting staff of the Department of Information Technology.
+            Meet the teaching faculty, adjunct faculty and supporting staff of IT Uravugal.
           </p>
         </div>
 

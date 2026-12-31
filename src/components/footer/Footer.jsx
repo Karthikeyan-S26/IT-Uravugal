@@ -190,8 +190,7 @@ const Footer = ({ onOpenTeam }) => {
           <div className="csea-footer__left-col">
             <h2 className="csea-footer__brand-title">IT Uravugal</h2>
             <p className="csea-footer__brand-sub">
-              DEPARTMENT OF INFORMATION<br />
-              TECHNOLOGY
+              IT Uravugal
             </p>
             <div className="csea-footer__brand-divider" aria-hidden="true" />
             <p className="csea-footer__college-title">

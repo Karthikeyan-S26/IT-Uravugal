@@ -1,10 +1,10 @@
 
 
 export const COMPUTE50_INTRO = {
-  eyebrow: "IT Uravugal · Department of Information Technology",
+  eyebrow: "IT Uravugal · Department of IT",
   theme: "From Legacy to Limitless",
   description:
-    "Distinguished lectures, hands-on workshops and a national-level hackathon bringing together the students, faculty and industry partners of the Department of Information Technology at Kongunadu College of Engineering and Technology.",
+    "Distinguished lectures, hands-on workshops and a national-level hackathon bringing together the students, faculty and industry partners of IT Uravugal at Kongunadu College of Engineering and Technology.",
   link: "https://csea.psgtech.ac.in/compute50",
   // Optional headline numbers shown under the intro. Edit or remove.
   stats: [

@@ -308,7 +308,7 @@ export function MobileHeroSection() {
           ======================================================== */}
       <div className="relative z-10 text-center select-none px-4 mt-2 mb-1">
         <h2 className="text-[9px] sm:text-[10px] font-bold tracking-[0.14em] uppercase text-neutral-800 leading-snug">
-          DEPARTMENT OF INFORMATION<br />TECHNOLOGY
+          IT Uravugal
         </h2>
         <p className="text-[8px] sm:text-[8.5px] font-medium tracking-[0.16em] uppercase text-neutral-500 mt-0.5">
           KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY

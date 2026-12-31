@@ -12,7 +12,7 @@ export const STORIES_DATA = [
     headingPrefix: "Who We",
     headingAccent: "Are",
     description:
-      "Established in 2007 with an intake of 60 students for B.Tech. IT, the Department of Information Technology at Kongunadu College of Engineering and Technology is recognized as a Research Center by Anna University, Chennai — preparing industry-ready professionals, researchers and entrepreneurs.",
+      "Established in 2007 with an intake of 60 students for B.Tech. IT, IT Uravugal at Kongunadu College of Engineering and Technology is recognized as a Research Center by Anna University, Chennai — preparing industry-ready professionals, researchers and entrepreneurs.",
     supporting: "— EST. 2007 · UG INTAKE 60 · RESEARCH CENTER",
     badge: "01 — WHO WE ARE",
     images: [
