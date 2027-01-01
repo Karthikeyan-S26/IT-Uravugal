@@ -9,7 +9,7 @@ export const EVENT_CATEGORIES = [
 export const EVENTS_DATA = [
   {
     id: "hackcsea-2026",
-    title: "IT Uravugal Hackathon '26",
+    title: "TEKCLUSTER",
     tagline: "24-Hour National Collegiate Hackathon",
     category: "Hackathons",
     date: "March 20 – 21, 2026",
@@ -36,7 +36,7 @@ export const EVENTS_DATA = [
   },
   {
     id: "prayatna-2026",
-    title: "Prayatna 2026",
+    title: "TEZARIO",
     tagline: "Annual National Technical Symposium",
     category: "Symposiums",
     date: "April 10 – 11, 2026",

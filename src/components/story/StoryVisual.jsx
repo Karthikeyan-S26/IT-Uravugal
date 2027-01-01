@@ -55,9 +55,9 @@ function ImpactStatsGrid({ stats = [] }) {
       animate={{ opacity: 1, scale: 1, y: 0 }}
       exit={{ opacity: 0, scale: 1.04, y: -15 }}
       transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-      className="absolute right-[4%] sm:right-[8%] lg:right-[10%] top-[14%] lg:top-[18%] z-20 w-[380px] sm:w-[480px] lg:w-[560px]"
+      className="absolute right-[8%] sm:right-[10%] lg:right-[12%] top-[14%] lg:top-[18%] z-20 w-[360px] sm:w-[440px] lg:w-[500px]"
     >
-      <div className="grid grid-cols-2 gap-5 sm:gap-6 lg:gap-8">
+      <div className="grid grid-cols-2 gap-6 sm:gap-7 lg:gap-8">
         {stats.map((stat, i) => (
           <motion.div
             key={stat.label}
@@ -166,7 +166,7 @@ export function StoryVisual({ story }) {
       )}
 
       {story.metadata?.bottomRight && (
-        <div className="absolute right-[6%] bottom-[4%] text-[10px] font-mono tracking-[0.2em] text-neutral-400 uppercase">
+        <div className="absolute right-[6%] bottom-[4%] z-10 text-[10px] font-mono tracking-[0.2em] text-neutral-400 uppercase">
           {story.metadata.bottomRight}
         </div>
       )}

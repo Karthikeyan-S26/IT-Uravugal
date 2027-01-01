@@ -22,39 +22,7 @@ export function MobileHeroSection() {
           ======================================================== */}
 
       {/* Top-Left Halftone Dot Cluster (Vector Masked) */}
-      <svg
-        className="absolute top-0 left-0 w-36 h-36 pointer-events-none z-0"
-        viewBox="0 0 160 160"
-        fill="none"
-        aria-hidden="true"
-      >
-        <defs>
-          <radialGradient id="ht-tl" cx="0%" cy="0%" r="95%">
-            <stop offset="0%" stopColor="#fff" stopOpacity="1" />
-            <stop offset="40%" stopColor="#fff" stopOpacity="0.7" />
-            <stop offset="70%" stopColor="#fff" stopOpacity="0.2" />
-            <stop offset="100%" stopColor="#fff" stopOpacity="0" />
-          </radialGradient>
-          <mask id="ht-tl-mask">
-            <rect width="160" height="160" fill="url(#ht-tl)" />
-          </mask>
-          <pattern
-            id="ht-tl-pattern"
-            width="8"
-            height="8"
-            patternUnits="userSpaceOnUse"
-          >
-            <circle cx="4" cy="4" r="2.2" fill="#0047FF" />
-          </pattern>
-        </defs>
-        <rect
-          width="160"
-          height="160"
-          fill="url(#ht-tl-pattern)"
-          mask="url(#ht-tl-mask)"
-          opacity="0.45"
-        />
-      </svg>
+      
 
       {/* Bottom-Left Halftone Dot Cluster (Vector Masked) */}
       <svg
@@ -258,49 +226,6 @@ export function MobileHeroSection() {
           <div className="w-3.5 h-[1.5px] bg-neutral-300 mt-1.5" />
         </div>
 
-        {/* Center Cube & Orbit Assembly */}
-        <div className="relative w-[125px] h-[100px] flex items-center justify-center">
-          {/* Atom Orbit Behind */}
-          <img
-            src="/csea_stickers/atom_orbit.png"
-            alt=""
-            className="absolute inset-0 w-full h-full object-contain pointer-events-none drop-shadow-xs"
-            style={{ width: "115px", height: "92px", margin: "auto" }}
-            aria-hidden="true"
-          />
-
-          {/* 3D IT Uravugal Cube */}
-          <img
-            src="/csea_stickers/csea_cube.png"
-            alt="IT Uravugal Cube"
-            className="relative z-10 object-contain drop-shadow-md"
-            style={{ width: "82px", height: "82px" }}
-          />
-
-          {/* Spark Diamond Star (Left) */}
-       
-
-          {/* Spark Diamond Star (Right) */}
-          <img
-            src="/csea_stickers/spark_diamond.png"
-            alt=""
-            className="absolute right-3 top-2 w-4 h-4 object-contain z-20 pointer-events-none"
-            aria-hidden="true"
-          />
-        </div>
-
-        {/* Right Side Handwritten Annotation */}
-        <div className="absolute right-2 top-1/2 -translate-y-1/2 z-10 pointer-events-none select-none text-right">
-          <p
-            className="text-right text-[#17233B] leading-[1.1]"
-            style={{ fontFamily: "'Caveat', cursive", fontSize: "16px" }}
-          >
-            for<br />a better<br />tomorrow
-          </p>
-          <span className="text-[12px] font-mono font-bold text-neutral-700 tracking-wider block mt-0.5">
-            &lt;/&gt;
-          </span>
-        </div>
       </div>
 
       {/* ========================================================
@@ -311,6 +236,11 @@ export function MobileHeroSection() {
           IT Uravugal
         </h2>
         <p className="text-[8px] sm:text-[8.5px] font-medium tracking-[0.16em] uppercase text-neutral-500 mt-0.5">
+      
+      
+      <p className="mt-2 text-4xl md:text-6xl font-extrabold tracking-tight text-neutral-900">
+        IT URAVUGAL
+      </p>
           KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY
         </p>
         <div className="w-9 h-[2px] bg-[#0047FF] rounded-full mx-auto mt-2" />

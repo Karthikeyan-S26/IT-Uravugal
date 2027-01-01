@@ -216,33 +216,13 @@ function TelescopeSection() {
 
       {/* Central logo and college text positioned below center */}
       <div className="center-identity">
-        <div className="center-graphic">
-          <img
-            src="/csea_stickers/atom_orbit.png"
-            className="graphic-orbit"
-            alt=""
-            aria-hidden="true"
-          />
-          <img
-            src="/csea_stickers/csea_cube.png"
-            className="graphic-cube"
-            alt="IT Uravugal Cube"
-          />
-          <img
-            src="/csea_stickers/spark_diamond.png"
-            className="graphic-spark spark-left"
-            alt=""
-            aria-hidden="true"
-          />
-          <img
-            src="/csea_stickers/spark_diamond.png"
-            className="graphic-spark spark-right"
-            alt=""
-            aria-hidden="true"
-          />
-        </div>
+        
+        
 
         <div className="center-identity__text">
+          <p className="mt-2 text-4xl md:text-6xl font-extrabold tracking-tight text-neutral-900">
+            IT URAVUGAL
+          </p>
           <p className="association-name">
             KONGUNADU COLLEGE OF ENGINEERING AND TECHNOLOGY
           </p>
