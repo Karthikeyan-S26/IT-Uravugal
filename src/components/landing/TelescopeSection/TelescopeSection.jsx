@@ -233,7 +233,7 @@ function TelescopeSection() {
       {/* Center scaling media (Desktop only) */}
       <div className="section__media hidden md:block">
         <div className="section__media__back">
-          <img src="/images/telescope/image-front.webp" alt="IT Uravugal" />
+          <img src="/images/telescope/image-front.jpeg" alt="IT Uravugal" />
         </div>
 
 
